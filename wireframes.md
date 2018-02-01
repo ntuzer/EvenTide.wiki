@@ -27,5 +27,6 @@
 ### Event Search Results Page
 ![](https://github.com/ntuzer/EvenTide/blob/master/wireframes/search.jpg?raw=true)
 
-
+### Event Show Page
+![](https://raw.githubusercontent.com/ntuzer/EvenTide/master/wireframes/event%20show%20page.jpg)
 
