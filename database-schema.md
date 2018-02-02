@@ -15,6 +15,7 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
+| user_id | integer | not null, foreign key, indexed (event owner) |
 | title | string | not null, indexed |
 | location | string | not null, indexed |
 | description | string | not null |
