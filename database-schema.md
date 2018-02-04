@@ -15,13 +15,12 @@
 | Column Name | Data Type | Details |
 | --- | --- | --- |
 | id | integer | not null, primary key |
-| user_id | integer | not null, foreign key, indexed (event owner) |
+| organizer_id | integer | not null, foreign key, indexed (event owner) |
 | title | string | not null, indexed |
 | location | string | not null, indexed |
 | description | string | not null |
 | event_image_url | string | not null |
 | category_id | integer | not null, foreign key |
-| organizer | string | not null |
 | min_price | integer | not null |
 | max_price | integer | not null |
 | start_date | datetime | not null |
