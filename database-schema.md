@@ -22,7 +22,7 @@
 | event_image_url | string | not null |
 | category_id | integer | not null, foreign key |
 | min_price | integer | not null |
-| max_price | integer | not null |
+| max_price | integer |  |
 | start_date | datetime | not null |
 | end_date | datetime | not null |
 | created_at | datetime | not null |
