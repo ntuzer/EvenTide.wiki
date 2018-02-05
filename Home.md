@@ -2,14 +2,14 @@
 
 [EvenTide Live](https://eventide-eventbrite-clone.herokuapp.com)
 
-[MVP List](mvp-list)
+* [MVP List](mvp-list)
 
-[Database Schema](database-schema)
+* [Database Schema](database-schema)
 
-[Routes](routes)
+* [Routes](routes)
 
-[Sample State](sample-state)
+* [Sample State](sample-state)
 
-[Component Hierarchy](component-hierarchy)
+* [Component Hierarchy](component-hierarchy)
 
-[Wireframes](wireframes)
+* [Wireframes](wireframes)
