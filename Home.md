@@ -1,6 +1,6 @@
 # Welcome to the EvenTide wiki!
 
-`https://eventide-eventbrite-clone.herokuapp.com`
+[Live Demo](https://eventide-eventbrite-clone.herokuapp.com)
 
 [MVP List](mvp-list)
 
