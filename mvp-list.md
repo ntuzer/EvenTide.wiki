@@ -28,12 +28,3 @@
 ### * Bonus: Event searching
 ### * Bonus: Google Maps Integration
 ### * Bonus: Articles
-
-
-4. Likes (2 days)
-Users can 'like' chirps, the like count is displayed for each chirp
-5. Dashboard and Profile (1 day)
-Users have a private dashboard of other user's chirps and a public profile of their own chirps
-6. Search Users (1 day)
-Users search for other users through text to see their profile
-7. A production README (0.5 days)
