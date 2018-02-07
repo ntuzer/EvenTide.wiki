@@ -6,7 +6,7 @@
 ### 2. Hosting on Heroku
 ### 3. ReadMe
 ### 4. Events
-  * Users can create, view (index and show), and edit events
+  * Users can create, and view (index and show) events
   * Adequate Styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature.
